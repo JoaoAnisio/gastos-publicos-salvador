@@ -1,0 +1,10 @@
+# macOS e Windows
+.DS_Store
+Thumbs.db
+
+# Temporários do Office
+~$*
+
+# Power BI (projetos .pbip)
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
